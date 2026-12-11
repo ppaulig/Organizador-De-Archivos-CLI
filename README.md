@@ -16,19 +16,19 @@ El objetivo principal de este repositorio es demostrar el dominio y la práctica
 ## ⤿ Ejempo de Funcionamiento
 Imagina que tienes una carpeta llamada `Descargas` con archivos desordenados. Al ejecutar el programa, la estructura cambia de la siguiente manera:   
 
-### ⚬ Estado inicial
+### Estado inicial
 `Descargas`/  
 ├── cancion.mp3  
 ├── script.js  
 ├── factura.pdf  
 └── foto.jpg    
 
-### ⚬ Comando
+### Comando
 ```bash
 npm start -- "./Descargas"
 ```  
   
-### ⚬ Estado final 
+### Estado final 
 `Descargas`/  
 ├── **Audio**/  
 │   └── cancion.mp3  
@@ -48,11 +48,11 @@ npm start -- "./Descargas"
 
 ## ⤿ Configuración y Comandos
 
-### ⚬ Requisitos
+### Requisitos
 - **Node.js**: v24.12.0 o superior.
 - **Gestor de paquetes**: npm (incluido con Node.js).
 
-### ⚬ Instalación
+### Instalación
 ```bash
 # Clonar el repositorio
 git clone https://github.com/ppaulig/Organizador-De-Archivos-CLI.git
@@ -61,7 +61,7 @@ git clone https://github.com/ppaulig/Organizador-De-Archivos-CLI.git
 npm install
 ```
   
-### ⚬ Uso
+### Uso
 Para organizar una carpeta, ejecuta el comando start seguido de la ruta (relativa o absoluta) tras el separador --:
 ```bash
 npm start -- "./ruta/de/la/carpeta"
